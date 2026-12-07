@@ -22,7 +22,7 @@ In 2014 werd Judoclub Oosterzele omgevormd tot een vzw.
 
 ## Overige functies:
 
-**Technisch directeur**: Davy De Troyer \
+**Hoofdtrainer**: Davy De Troyer \
 **Ere-Voorzitters**: Alain De Vos & Jimmy Couchie
 
 ## Rekening- en clubnummer:

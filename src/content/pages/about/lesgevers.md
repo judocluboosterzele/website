@@ -8,7 +8,7 @@ lesgevers:
     info:
       - "Trainer B"
       - "2de dan"
-      - "Technisch directeur"
+      - "Hoofdtrainer"
 
   - name: "Nele Heylbroeck"
     image: "nele.jpg"
